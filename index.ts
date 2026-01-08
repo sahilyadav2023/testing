@@ -23,3 +23,4 @@ class Greeter {
 const greeter = new Greeter('TypeScript');
 console.log(greeter.greet());
 console.log(greet('User'));
+console.log(greet('User'));
